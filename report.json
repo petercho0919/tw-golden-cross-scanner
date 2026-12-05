@@ -3596,17 +3596,6 @@
     "forward_return_pct": 9.85
    },
    {
-    "stock_id": "6416",
-    "stock_name": "瑞祺電通",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-03",
-    "signal_close": 122,
-    "today_close": 134,
-    "forward_return_pct": 9.84
-   },
-   {
     "stock_id": "6590",
     "stock_name": "普鴻",
     "type": "tpex",
@@ -3662,17 +3651,6 @@
     "forward_return_pct": 0
    },
    {
-    "stock_id": "9933",
-    "stock_name": "中鼎",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-03",
-    "signal_close": 61.5,
-    "today_close": 61.5,
-    "forward_return_pct": 0
-   },
-   {
     "stock_id": "6166",
     "stock_name": "凌華",
     "type": "twse",
@@ -3693,17 +3671,6 @@
     "signal_close": 23.15,
     "today_close": 23.05,
     "forward_return_pct": -0.43
-   },
-   {
-    "stock_id": "9907",
-    "stock_name": "統一實",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-03",
-    "signal_close": 13.05,
-    "today_close": 12.95,
-    "forward_return_pct": -0.77
    },
    {
     "stock_id": "6223",
@@ -3737,17 +3704,6 @@
     "signal_close": 226,
     "today_close": 218,
     "forward_return_pct": -3.54
-   },
-   {
-    "stock_id": "8299",
-    "stock_name": "群聯",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-03",
-    "signal_close": 1835,
-    "today_close": 1760,
-    "forward_return_pct": -4.09
    },
    {
     "stock_id": "6588",
@@ -3834,6 +3790,54 @@
     "signal_type": "12個月新低",
     "signal_date": "2026-04-02",
     "signal_close": 5.54,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "6416",
+    "stock_name": "瑞祺電通",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-03",
+    "signal_close": 122,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "9933",
+    "stock_name": "中鼎",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-03",
+    "signal_close": 61.5,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "9907",
+    "stock_name": "統一實",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-03",
+    "signal_close": 13.05,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "8299",
+    "stock_name": "群聯",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-03",
+    "signal_close": 1835,
     "today_close": null,
     "forward_return_pct": null,
     "note": "查無今日收盤資料（可能停牌或當天非交易日）"
@@ -4409,5 +4413,5 @@
    }
   ]
  },
- "generated_at": "2026-12-05 06:23"
+ "generated_at": "2026-12-06 06:29"
 }
