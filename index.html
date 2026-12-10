@@ -1,56 +1,47 @@
-<title>台股每日掃描 — 2026-12-08</title>
+<title>台股每日掃描 — 進行中</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="180">
 <style>
 :root {
   --paper: #F6F7F9; --paper-raised: #FFFFFF; --ink: #171B23; --muted: #5B6472; --faint: #E4E7EC;
-  --accent: #2E3F6B; --accent-soft: #E8ECF5;
-  --up: #B23A3A; --up-soft: #F7E9E9; --down: #2E7D5C; --down-soft: #E8F2ED;
+  --accent: #2E3F6B; --accent-soft: #E8ECF5; --up: #B23A3A; --down: #2E7D5C;
   --surge: #97701E; --surge-soft: #FBF1DC; --surge-border: #D9B463;
 }
-:root[data-theme="dark"] {
-  --paper: #14171D; --paper-raised: #1C2028; --ink: #E9EBEF; --muted: #9198A6; --faint: #2B303B;
-  --accent: #8FA3D6; --accent-soft: #232B42;
-  --up: #E08585; --up-soft: #3A2222; --down: #7FCBA6; --down-soft: #1F3229;
-  --surge: #E0BD6E; --surge-soft: #3A2F14; --surge-border: #7A5F27;
-}
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #14171D; --paper-raised: #1C2028; --ink: #E9EBEF; --muted: #9198A6; --faint: #2B303B;
-    --accent: #8FA3D6; --accent-soft: #232B42;
-    --up: #E08585; --up-soft: #3A2222; --down: #7FCBA6; --down-soft: #1F3229;
+  :root { --paper: #14171D; --paper-raised: #1C2028; --ink: #E9EBEF; --muted: #9198A6; --faint: #2B303B; --accent: #8FA3D6; --accent-soft: #232B42; --up: #E08585; --down: #7FCBA6;
     --surge: #E0BD6E; --surge-soft: #3A2F14; --surge-border: #7A5F27;
   }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'IBM Plex Sans', -apple-system, sans-serif; line-height: 1.5; }
-.wrap { max-width: 880px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
-.masthead { border-bottom: 2px solid var(--ink); padding-bottom: 1.1rem; margin-bottom: 1.25rem; }
-.masthead .kicker { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.35rem; }
-.masthead h1 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 30px; letter-spacing: -0.01em; margin: 0 0 0.3rem; text-wrap: balance; }
-.masthead .sub { color: var(--muted); font-size: 14px; margin: 0; }
-
-.tabs { display: flex; gap: 4px; margin-bottom: 2rem; border-bottom: 1px solid var(--faint); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+.masthead h1 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 26px; margin: 0 0 0.4rem; }
+.sub { color: var(--muted); font-size: 13px; margin: 0 0 1.5rem; font-family: 'IBM Plex Mono', monospace; }
+.badge { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 12px; padding: 3px 10px; border-radius: 20px; font-family: 'IBM Plex Mono', monospace; margin-bottom: 0.9rem; }
+.progress-track { background: var(--faint); border-radius: 8px; height: 10px; overflow: hidden; margin-bottom: 0.6rem; }
+.progress-fill { background: var(--accent); height: 100%; }
+.progress-label { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); font-family: 'IBM Plex Mono', monospace; margin-bottom: 1.75rem; }
+.tabs { display: flex; gap: 4px; margin-bottom: 1.75rem; border-bottom: 1px solid var(--faint); }
 .tab { font-size: 14px; font-weight: 500; color: var(--muted); background: none; border: none; padding: 10px 4px; margin-right: 1.5rem; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .tab:hover { color: var(--ink); }
 .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .tab[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
 .panel { display: none; }
 .panel.active { display: block; }
-
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--faint); border: 1px solid var(--faint); border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem; }
-.stat { background: var(--paper-raised); padding: 0.9rem 1rem; }
-.stat .n { font-family: 'IBM Plex Mono', monospace; font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--faint); border: 1px solid var(--faint); border-radius: 10px; overflow: hidden; margin-bottom: 1.75rem; }
+.stat { background: var(--paper-raised); padding: 0.85rem 1rem; }
+.stat .n { font-family: 'IBM Plex Mono', monospace; font-size: 19px; font-weight: 600; }
 .stat .l { font-size: 12px; color: var(--muted); margin-top: 2px; }
-section { margin-bottom: 2.75rem; }
-.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem; border-bottom: 1px solid var(--faint); padding-bottom: 0.6rem; }
-.section-head h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 19px; margin: 0; }
-.section-head p { margin: 0; font-size: 13px; color: var(--muted); max-width: 32ch; text-align: right; }
-.legend { display: flex; gap: 1.1rem; font-size: 12px; color: var(--muted); margin-bottom: 0.75rem; flex-wrap: wrap; }
+.group { margin-bottom: 2rem; }
+h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 18px; margin: 0 0 0.8rem; }
+.subtable { margin-bottom: 1.2rem; }
+.subtable h3 { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; font-weight: 500; color: var(--accent); background: var(--accent-soft); display: inline-block; padding: 3px 9px; border-radius: 5px; margin: 0 0 0.5rem; }
 .tablewrap { overflow-x: auto; border: 1px solid var(--faint); border-radius: 10px; }
-table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 480px; }
-thead th { text-align: right; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); padding: 10px 12px; background: var(--accent-soft); white-space: nowrap; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 700px; }
+thead th { text-align: right; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 10.5px; color: var(--muted); padding: 8px 11px; background: var(--paper-raised); border-bottom: 1px solid var(--faint); white-space: nowrap; }
 thead th:first-child, thead th:nth-child(2), thead th:nth-child(3) { text-align: left; }
-tbody td { padding: 9px 12px; text-align: right; border-top: 1px solid var(--faint); font-variant-numeric: tabular-nums; white-space: nowrap; }
-tbody td:first-child, tbody td:nth-child(2), tbody td:nth-child(3) { text-align: left; font-variant-numeric: normal; }
+tbody td { padding: 7px 11px; text-align: right; border-top: 1px solid var(--faint); font-variant-numeric: tabular-nums; background: var(--paper-raised); }
+tbody td:first-child, tbody td:nth-child(2), tbody td:nth-child(3) { text-align: left; }
 tbody tr.surge td { background: var(--surge-soft); }
 tbody tr.surge td:first-child { box-shadow: inset 3px 0 0 var(--surge-border); }
 .name { font-weight: 500; }
@@ -62,385 +53,155 @@ tbody tr.surge td:first-child { box-shadow: inset 3px 0 0 var(--surge-border); }
 .num { font-family: 'IBM Plex Mono', monospace; }
 .pos { color: var(--up); font-family: 'IBM Plex Mono', monospace; }
 .neg { color: var(--down); font-family: 'IBM Plex Mono', monospace; }
-.zero { color: var(--muted); font-family: 'IBM Plex Mono', monospace; }
-.badge { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; padding: 2px 6px; border-radius: 4px; background: var(--surge-soft); color: var(--surge); border: 1px solid var(--surge-border); }
-.dash { color: var(--muted); }
-.note { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--faint); font-size: 12px; color: var(--muted); font-family: 'IBM Plex Mono', monospace; }
-
-.group { margin-bottom: 2.75rem; }
-.group-head { margin-bottom: 1rem; }
-.group-head h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; margin: 0 0 0.2rem; }
-.group-head p { margin: 0; font-size: 13px; color: var(--muted); }
-.subtable { margin-bottom: 1.4rem; }
-.subtable h3 { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.03em; color: var(--accent); background: var(--accent-soft); display: inline-block; padding: 3px 10px; border-radius: 5px; margin: 0 0 0.6rem; }
-.empty-row td { color: var(--muted); font-size: 13px; padding: 14px; text-align: center; }
-
+.zero, .dash { color: var(--muted); font-family: 'IBM Plex Mono', monospace; }
+.empty-row td { color: var(--muted); font-size: 12.5px; padding: 12px; text-align: center; }
+.legend { font-size: 12px; color: var(--muted); margin: -0.4rem 0 0.9rem; }
+.note { margin-top: 2rem; font-size: 12px; color: var(--muted); font-family: 'IBM Plex Mono', monospace; }
 @media (max-width: 640px) {
   .wrap { padding: 1.5rem 1rem 3rem; }
-  .masthead h1 { font-size: 24px; }
-  .stats { grid-template-columns: repeat(2, 1fr); }
-  .stat .n { font-size: 19px; }
-  .section-head { flex-direction: column; align-items: flex-start; gap: 0.3rem; }
-  .section-head p { text-align: left; max-width: none; }
-  table { font-size: 12.5px; }
-  thead th, tbody td { padding: 7px 9px; }
   .tabs { overflow-x: auto; }
 }
 </style>
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <div class="wrap">
   <header class="masthead">
-    <p class="kicker">TW Daily Scanner</p>
+    <span class="badge">● 掃描進行中</span>
     <h1>台股每日掃描</h1>
-    <p class="sub">資料日期 2026-12-08／驗證對照前一交易日 2026-12-07／執行完成 2026-12-09 09:38</p>
+    <p class="sub">資料日期 2026-12-10 · 頁面每 3 分鐘自動重新整理</p>
   </header>
 
+  <div class="progress-track"><div class="progress-fill" style="width:0%"></div></div>
+  <div class="progress-label"><span>0 / 2179 檔（0%）</span><span>預估剩餘 約 3 小時 42 分鐘</span></div>
+
   <div class="tabs" role="tablist">
-    <button class="tab" role="tab" id="tab-cross" aria-selected="true" aria-controls="panel-cross" onclick="switchTab('cross')">黃金交叉</button>
+    <button class="tab" role="tab" id="tab-cross" aria-selected="true" aria-controls="panel-cross" onclick="switchTab('cross')">黃金交叉（目前0檔）</button>
     <button class="tab" role="tab" id="tab-extreme" aria-selected="false" aria-controls="panel-extreme" onclick="switchTab('extreme')">創新高 / 創新低</button>
-    <button class="tab" role="tab" id="tab-breakout" aria-selected="false" aria-controls="panel-breakout" onclick="switchTab('breakout')">突破盤整</button>
+    <button class="tab" role="tab" id="tab-breakout" aria-selected="false" aria-controls="panel-breakout" onclick="switchTab('breakout')">突破盤整（目前0檔）</button>
   </div>
 
   <div class="panel active" id="panel-cross" role="tabpanel" aria-labelledby="tab-cross">
     <div class="stats">
-      <div class="stat"><div class="n">2,179</div><div class="l">全市場掃描檔數</div></div>
-      <div class="stat"><div class="n">75</div><div class="l">黃金交叉檔數</div></div>
-      <div class="stat"><div class="n">10</div><div class="l">base 清單</div></div>
-      <div class="stat"><div class="n">2</div><div class="l">量增 highlight</div></div>
+      <div class="stat"><div class="n">0</div><div class="l">已掃描</div></div>
+      <div class="stat"><div class="n">0</div><div class="l">目前發現黃金交叉</div></div>
     </div>
-    <section>
-      <div class="section-head">
-        <h2>今日訊號 — base 清單</h2>
-        <p>成交量 &gt; 1000 張 且 5日均量 &ge; 100張，依當日漲跌幅排序</p>
-      </div>
-      <div class="legend">
-        <span><span class="badge" style="background:var(--surge-soft)">&nbsp;</span>&nbsp;量增 &gt; 前5日均量 1.3倍</span>
-      </div>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th><th>幅度</th></tr></thead>
-          <tbody>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8027.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8027</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8027.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8027?s=technical-analysis">鈦昇</a></td><td class="num">110.00</td><td class="num">117.00</td><td class="pos">+6.36%</td><td class="num">1,207</td><td class="num">1,173</td><td class="pos">+3.0%</td><td class="num">+0.18%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3498.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3498</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3498.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3498?s=technical-analysis">陽程</a></td><td class="num">157.50</td><td class="num">165.50</td><td class="pos">+5.08%</td><td class="num">2,480</td><td class="num">2,062</td><td class="pos">+20.0%</td><td class="num">+1.21%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3162.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3162</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3162.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3162?s=technical-analysis">精確</a></td><td class="num">56.80</td><td class="num">59.00</td><td class="pos">+3.87%</td><td class="num">1,552</td><td class="num">3,041</td><td class="neg">-49.0%</td><td class="num">+0.48%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3034.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3034</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3034.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3034?s=technical-analysis">聯詠</a></td><td class="num">438.50</td><td class="num">450.50</td><td class="pos">+2.74%</td><td class="num">1,753</td><td class="num">2,769</td><td class="neg">-37.0%</td><td class="num">+0.23%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2388.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2388</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2388.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2388?s=technical-analysis">威盛</a></td><td class="num">48.90</td><td class="num">50.20</td><td class="pos">+2.66%</td><td class="num">1,444</td><td class="num">2,281</td><td class="neg">-37.0%</td><td class="num">+0.62%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2609.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2609</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2609.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2609?s=technical-analysis">陽明</a></td><td class="num">56.70</td><td class="num">58.10</td><td class="pos">+2.47%</td><td class="num">11,208</td><td class="num">9,863</td><td class="pos">+14.0%</td><td class="num">+0.42%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2615.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2615</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2615.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2615?s=technical-analysis">萬海</a></td><td class="num">100.50</td><td class="num">102.50</td><td class="pos">+1.99%</td><td class="num">13,032</td><td class="num">33,256</td><td class="neg">-61.0%</td><td class="num">+0.67%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2027.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2027</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2027.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2027?s=technical-analysis">大成鋼</a></td><td class="num">46.25</td><td class="num">46.95</td><td class="pos">+1.51%</td><td class="num">7,634</td><td class="num">15,082</td><td class="neg">-49.0%</td><td class="num">+1.33%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1416.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1416</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1416.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1416?s=technical-analysis">廣豐</a></td><td class="num">17.00</td><td class="num">17.20</td><td class="pos">+1.18%</td><td class="num">19,683</td><td class="num">13,230</td><td class="pos">+49.0%</td><td class="num">+1.28%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5227.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">5227</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5227.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5227?s=technical-analysis">立凱-KY</a></td><td class="num">23.70</td><td class="num">23.80</td><td class="pos">+0.42%</td><td class="num">1,187</td><td class="num">560</td><td class="pos">+112.0%</td><td class="num">+0.56%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-    
-  <section>
-    <div class="section-head">
-      <h2>前一交易日訊號驗證</h2>
-      <p>2026-12-07 base 清單全部標的，對照 2026-12-08 收盤的隔日報酬</p>
-    </div>
-    <div class="legend">
-      <span><span class="badge">量增</span>該標的當時被標記為量增</span>
-    </div>
+    <p class="legend">本日成交量 &gt; 1000張才會顯示</p>
+    <p class="legend">量增 &gt; 前5日均量 1.3倍者已 <span style="background:var(--surge-soft);box-shadow:inset 3px 0 0 var(--surge-border);padding:1px 6px;">highlight</span></p>
     <div class="tablewrap">
       <table>
-        <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>訊號日收盤</th><th>今收盤</th><th>隔日報酬</th><th>標記</th></tr></thead>
+        <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th><th>幅度</th></tr></thead>
         <tbody>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3051.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3051</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3051.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3051?s=technical-analysis">力特</a></td><td class="num">20.40</td><td class="num">22.40</td><td class="pos">+9.80%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5309.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">5309</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5309.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5309?s=technical-analysis">系統電</a></td><td class="num">44.05</td><td class="num">47.60</td><td class="pos">+8.06%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5905.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">5905</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5905.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5905?s=technical-analysis">南仁湖</a></td><td class="num">6.36</td><td class="num">6.72</td><td class="pos">+5.66%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2374.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2374</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2374.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2374?s=technical-analysis">佳能</a></td><td class="num">44.60</td><td class="num">46.60</td><td class="pos">+4.48%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6874.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6874</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6874.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6874?s=technical-analysis">倍力</a></td><td class="num">71.00</td><td class="num">72.00</td><td class="pos">+1.41%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8926.TW/technical-analysis" target="_blank" rel="noopener noreferrer">8926</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8926.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8926?s=technical-analysis">台汽電</a></td><td class="num">46.85</td><td class="num">47.35</td><td class="pos">+1.07%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3207.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3207</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3207.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3207?s=technical-analysis">耀勝</a></td><td class="num">31.60</td><td class="num">31.90</td><td class="pos">+0.95%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3443.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3443</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3443.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3443?s=technical-analysis">創意</a></td><td class="num">6,460.00</td><td class="num">6,390.00</td><td class="neg">-1.08%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/4174.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">4174</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/4174.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/4174?s=technical-analysis">浩鼎</a></td><td class="num">86.10</td><td class="num">82.40</td><td class="neg">-4.30%</td><td><span class="badge">量增</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2497.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2497</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2497.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2497?s=technical-analysis">怡利電</a></td><td class="num">36.05</td><td class="num">34.50</td><td class="neg">-4.30%</td><td><span class="badge">量增</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6148.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6148</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6148.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6148?s=technical-analysis">驊宏資</a></td><td class="num">51.90</td><td class="num">47.10</td><td class="neg">-9.25%</td><td><span class="badge">量增</span></td></tr>
+<tr class="empty-row"><td colspan="10">目前還沒掃到黃金交叉標的</td></tr>
         </tbody>
       </table>
     </div>
-  </section>
-    <section>
-      <div class="section-head">
-        <h2>完整清單 — 全部黃金交叉標的</h2>
-        <p>本日成交量 &gt; 1000張，依 MA5 超越 MA20 幅度排序，共 10 檔</p>
-      </div>
-      <div class="legend">
-        <span><span class="badge" style="background:var(--surge-soft)">&nbsp;</span>&nbsp;量增 &gt; 前5日均量 1.3倍</span>
-      </div>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th><th>幅度</th></tr></thead>
-          <tbody>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2027.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2027</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2027.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2027?s=technical-analysis">大成鋼</a></td><td class="num">46.25</td><td class="num">46.95</td><td class="pos">+1.51%</td><td class="num">7,634</td><td class="num">15,082</td><td class="neg">-49.0%</td><td class="num">+1.33%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1416.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1416</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1416.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1416?s=technical-analysis">廣豐</a></td><td class="num">17.00</td><td class="num">17.20</td><td class="pos">+1.18%</td><td class="num">19,683</td><td class="num">13,230</td><td class="pos">+49.0%</td><td class="num">+1.28%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3498.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3498</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3498.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3498?s=technical-analysis">陽程</a></td><td class="num">157.50</td><td class="num">165.50</td><td class="pos">+5.08%</td><td class="num">2,480</td><td class="num">2,062</td><td class="pos">+20.0%</td><td class="num">+1.21%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2615.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2615</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2615.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2615?s=technical-analysis">萬海</a></td><td class="num">100.50</td><td class="num">102.50</td><td class="pos">+1.99%</td><td class="num">13,032</td><td class="num">33,256</td><td class="neg">-61.0%</td><td class="num">+0.67%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2388.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2388</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2388.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2388?s=technical-analysis">威盛</a></td><td class="num">48.90</td><td class="num">50.20</td><td class="pos">+2.66%</td><td class="num">1,444</td><td class="num">2,281</td><td class="neg">-37.0%</td><td class="num">+0.62%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5227.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">5227</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5227.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5227?s=technical-analysis">立凱-KY</a></td><td class="num">23.70</td><td class="num">23.80</td><td class="pos">+0.42%</td><td class="num">1,187</td><td class="num">560</td><td class="pos">+112.0%</td><td class="num">+0.56%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3162.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3162</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3162.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3162?s=technical-analysis">精確</a></td><td class="num">56.80</td><td class="num">59.00</td><td class="pos">+3.87%</td><td class="num">1,552</td><td class="num">3,041</td><td class="neg">-49.0%</td><td class="num">+0.48%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2609.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2609</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2609.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2609?s=technical-analysis">陽明</a></td><td class="num">56.70</td><td class="num">58.10</td><td class="pos">+2.47%</td><td class="num">11,208</td><td class="num">9,863</td><td class="pos">+14.0%</td><td class="num">+0.42%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3034.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3034</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3034.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3034?s=technical-analysis">聯詠</a></td><td class="num">438.50</td><td class="num">450.50</td><td class="pos">+2.74%</td><td class="num">1,753</td><td class="num">2,769</td><td class="neg">-37.0%</td><td class="num">+0.23%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8027.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8027</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8027.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8027?s=technical-analysis">鈦昇</a></td><td class="num">110.00</td><td class="num">117.00</td><td class="pos">+6.36%</td><td class="num">1,207</td><td class="num">1,173</td><td class="pos">+3.0%</td><td class="num">+0.18%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
   </div>
 
   <div class="panel" id="panel-extreme" role="tabpanel" aria-labelledby="tab-extreme">
-<div class="group">
-    <div class="group-head">
-      <h2>創新高</h2>
-      <p>今日收盤價創各區間新高，5日均量 ≥ 100張 且 本日成交量 &gt; 1000張，只標最長符合區間</p>
-    </div>
-    <div class="legend">
-      <span><span class="badge" style="background:var(--surge-soft)">&nbsp;</span>&nbsp;量增 &gt; 前5日均量 1.3倍</span>
-    </div>
-<div class="subtable">
-      <h3>12個月新高</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
-          <tbody>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2254.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2254</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2254.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2254?s=technical-analysis">巨鎧精密-創</a></td><td class="num">114.50</td><td class="num">120.00</td><td class="pos">+4.80%</td><td class="num">3,917</td><td class="num">2,898</td><td class="pos">+35.0%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6199.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6199</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6199.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6199?s=technical-analysis">天品</a></td><td class="num">176.50</td><td class="num">181.00</td><td class="pos">+2.55%</td><td class="num">10,595</td><td class="num">9,732</td><td class="pos">+9.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6245.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6245</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6245.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6245?s=technical-analysis">立端</a></td><td class="num">107.00</td><td class="num">113.00</td><td class="pos">+5.61%</td><td class="num">41,137</td><td class="num">4,940</td><td class="pos">+733.0%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8415.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8415</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8415.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8415?s=technical-analysis">大國鋼</a></td><td class="num">48.20</td><td class="num">50.60</td><td class="pos">+4.98%</td><td class="num">4,087</td><td class="num">6,133</td><td class="neg">-33.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5490.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">5490</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5490.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5490?s=technical-analysis">同亨</a></td><td class="num">35.10</td><td class="num">36.40</td><td class="pos">+3.70%</td><td class="num">35,510</td><td class="num">9,305</td><td class="pos">+282.0%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6140.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6140</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6140.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6140?s=technical-analysis">訊達</a></td><td class="num">37.75</td><td class="num">41.50</td><td class="pos">+9.93%</td><td class="num">18,549</td><td class="num">20,120</td><td class="neg">-8.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6590.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6590</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6590.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6590?s=technical-analysis">普鴻</a></td><td class="num">116.50</td><td class="num">128.00</td><td class="pos">+9.87%</td><td class="num">1,455</td><td class="num">822</td><td class="pos">+77.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3285.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3285</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3285.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3285?s=technical-analysis">微端</a></td><td class="num">57.80</td><td class="num">63.50</td><td class="pos">+9.86%</td><td class="num">1,446</td><td class="num">891</td><td class="pos">+62.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-<div class="subtable">
-      <h3>6個月新高</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
-          <tbody>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5521.TW/technical-analysis" target="_blank" rel="noopener noreferrer">5521</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5521.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5521?s=technical-analysis">工信</a></td><td class="num">11.70</td><td class="num">11.75</td><td class="pos">+0.43%</td><td class="num">2,067</td><td class="num">1,774</td><td class="pos">+17.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1477.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1477</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1477.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1477?s=technical-analysis">聚陽</a></td><td class="num">249.50</td><td class="num">274.00</td><td class="pos">+9.82%</td><td class="num">3,991</td><td class="num">2,868</td><td class="pos">+39.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1476.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1476</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1476.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1476?s=technical-analysis">儒鴻</a></td><td class="num">365.00</td><td class="num">401.50</td><td class="pos">+10.00%</td><td class="num">4,262</td><td class="num">2,178</td><td class="pos">+96.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-<div class="subtable">
-      <h3>3個月新高</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
-          <tbody>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2548.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2548</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2548.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2548?s=technical-analysis">華固</a></td><td class="num">97.70</td><td class="num">99.10</td><td class="pos">+1.43%</td><td class="num">2,732</td><td class="num">1,600</td><td class="pos">+71.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-<div class="subtable">
-      <h3>1個月新高</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
-          <tbody>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3685.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3685</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3685.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3685?s=technical-analysis">元創精密</a></td><td class="num">32.30</td><td class="num">33.90</td><td class="pos">+4.95%</td><td class="num">3,732</td><td class="num">3,381</td><td class="pos">+10.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6263.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6263</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6263.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6263?s=technical-analysis">普萊德</a></td><td class="num">151.50</td><td class="num">166.00</td><td class="pos">+9.57%</td><td class="num">1,102</td><td class="num">202</td><td class="pos">+446.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8234.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8234</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8234.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8234?s=technical-analysis">新漢</a></td><td class="num">57.90</td><td class="num">63.60</td><td class="pos">+9.84%</td><td class="num">4,082</td><td class="num">1,053</td><td class="pos">+288.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6166.TW/technical-analysis" target="_blank" rel="noopener noreferrer">6166</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6166.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6166?s=technical-analysis">凌華</a></td><td class="num">93.60</td><td class="num">102.50</td><td class="pos">+9.51%</td><td class="num">2,513</td><td class="num">1,125</td><td class="pos">+123.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6919.TW/technical-analysis" target="_blank" rel="noopener noreferrer">6919</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6919.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6919?s=technical-analysis">康霈*</a></td><td class="num">69.00</td><td class="num">75.90</td><td class="pos">+10.00%</td><td class="num">11,600</td><td class="num">7,341</td><td class="pos">+58.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/7689.TW/technical-analysis" target="_blank" rel="noopener noreferrer">7689</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/7689.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/7689?s=technical-analysis">大鵬科CLMX</a></td><td class="num">126.00</td><td class="num">138.50</td><td class="pos">+9.92%</td><td class="num">1,747</td><td class="num">102</td><td class="pos">+1613.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8050.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8050</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8050.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8050?s=technical-analysis">廣積</a></td><td class="num">52.10</td><td class="num">57.10</td><td class="pos">+9.60%</td><td class="num">3,257</td><td class="num">827</td><td class="pos">+294.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2395.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2395</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2395.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2395?s=technical-analysis">研華</a></td><td class="num">605.00</td><td class="num">654.00</td><td class="pos">+8.10%</td><td class="num">3,752</td><td class="num">1,955</td><td class="pos">+92.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1229.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1229</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1229.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1229?s=technical-analysis">聯華</a></td><td class="num">40.70</td><td class="num">41.25</td><td class="pos">+1.35%</td><td class="num">2,866</td><td class="num">1,891</td><td class="pos">+52.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3704.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3704</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3704.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3704?s=technical-analysis">合勤控</a></td><td class="num">40.40</td><td class="num">40.50</td><td class="pos">+0.25%</td><td class="num">23,448</td><td class="num">13,470</td><td class="pos">+74.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3529.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3529</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3529.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3529?s=technical-analysis">力旺</a></td><td class="num">2,850.00</td><td class="num">2,950.00</td><td class="pos">+3.51%</td><td class="num">5,696</td><td class="num">939</td><td class="pos">+507.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2501.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2501</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2501.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2501?s=technical-analysis">國建</a></td><td class="num">21.45</td><td class="num">22.35</td><td class="pos">+4.20%</td><td class="num">3,082</td><td class="num">1,357</td><td class="pos">+127.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3022.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3022</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3022.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3022?s=technical-analysis">威強電</a></td><td class="num">73.30</td><td class="num">80.60</td><td class="pos">+9.96%</td><td class="num">3,800</td><td class="num">1,469</td><td class="pos">+159.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3051.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3051</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3051.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3051?s=technical-analysis">力特</a></td><td class="num">20.40</td><td class="num">22.40</td><td class="pos">+9.80%</td><td class="num">13,967</td><td class="num">2,230</td><td class="pos">+526.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+<div class="group"><h2>創新高（目前為止）</h2><p class="legend">5日均量 &ge; 100張 且 本日成交量 &gt; 1000張，只標最長符合區間</p><p class="legend">量增 &gt; 前5日均量 1.3倍者已 <span style="background:var(--surge-soft);box-shadow:inset 3px 0 0 var(--surge-border);padding:1px 6px;">highlight</span></p><div class="subtable">
+  <h3>12個月新高</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
+      <tbody>
+<tr class="empty-row"><td colspan="9">目前還沒掃到符合的標的</td></tr>
+      </tbody>
+    </table>
   </div>
-<div class="group">
-    <div class="group-head">
-      <h2>創新低</h2>
-      <p>今日收盤價創各區間新低，5日均量 ≥ 100張 且 本日成交量 &gt; 1000張，只標最長符合區間</p>
-    </div>
-    <div class="legend">
-      <span><span class="badge" style="background:var(--surge-soft)">&nbsp;</span>&nbsp;量增 &gt; 前5日均量 1.3倍</span>
-    </div>
+</div>
 <div class="subtable">
-      <h3>12個月新低</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
-          <tbody>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8932.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8932</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8932.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8932?s=technical-analysis">智通*</a></td><td class="num">48.00</td><td class="num">48.00</td><td class="zero">0.00%</td><td class="num">1,308</td><td class="num">4,534</td><td class="neg">-71.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1589.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1589</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1589.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1589?s=technical-analysis">永冠-KY</a></td><td class="num">6.15</td><td class="num">5.54</td><td class="neg">-9.92%</td><td class="num">8,432</td><td class="num">901</td><td class="pos">+836.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/0053.TW/technical-analysis" target="_blank" rel="noopener noreferrer">0053</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/0053.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/0053?s=technical-analysis">元大科技市值</a></td><td class="num">214.75</td><td class="num">24.96</td><td class="neg">-88.38%</td><td class="num">15,581</td><td class="num">810</td><td class="pos">+1824.0%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2889.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2889</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2889.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2889?s=technical-analysis">國票金</a></td><td class="num">14.15</td><td class="num">14.15</td><td class="zero">0.00%</td><td class="num">2,595</td><td class="num">7,256</td><td class="neg">-64.0%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2646.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2646</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2646.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2646?s=technical-analysis">星宇航空</a></td><td class="num">18.45</td><td class="num">18.10</td><td class="neg">-1.90%</td><td class="num">3,948</td><td class="num">3,106</td><td class="pos">+27.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2633.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2633</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2633.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2633?s=technical-analysis">台灣高鐵</a></td><td class="num">24.85</td><td class="num">24.75</td><td class="neg">-0.40%</td><td class="num">7,497</td><td class="num">4,202</td><td class="pos">+78.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-<div class="subtable">
-      <h3>6個月新低</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
-          <tbody>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6209.TW/technical-analysis" target="_blank" rel="noopener noreferrer">6209</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6209.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6209?s=technical-analysis">今國光</a></td><td class="num">58.40</td><td class="num">53.90</td><td class="neg">-7.71%</td><td class="num">6,958</td><td class="num">4,321</td><td class="pos">+61.0%</td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8155.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8155</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8155.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8155?s=technical-analysis">博智</a></td><td class="num">195.50</td><td class="num">176.00</td><td class="neg">-9.97%</td><td class="num">2,968</td><td class="num">1,479</td><td class="pos">+101.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-<div class="subtable">
-      <h3>3個月新低</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
-          <tbody>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/0055.TW/technical-analysis" target="_blank" rel="noopener noreferrer">0055</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/0055.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/0055?s=technical-analysis">元大MSCI金融</a></td><td class="num">40.34</td><td class="num">40.15</td><td class="neg">-0.47%</td><td class="num">1,625</td><td class="num">1,371</td><td class="pos">+19.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1102.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1102</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1102.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1102?s=technical-analysis">亞泥</a></td><td class="num">32.10</td><td class="num">31.95</td><td class="neg">-0.47%</td><td class="num">8,454</td><td class="num">6,171</td><td class="pos">+37.0%</td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3617.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3617</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3617.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3617?s=technical-analysis">碩天</a></td><td class="num">231.00</td><td class="num">213.00</td><td class="neg">-7.79%</td><td class="num">1,145</td><td class="num">383</td><td class="pos">+199.0%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2881.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2881</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2881.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2881?s=technical-analysis">富邦金</a></td><td class="num">125.50</td><td class="num">125.50</td><td class="zero">0.00%</td><td class="num">17,032</td><td class="num">21,256</td><td class="neg">-20.0%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2886.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2886</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2886.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2886?s=technical-analysis">兆豐金</a></td><td class="num">46.40</td><td class="num">45.50</td><td class="neg">-1.94%</td><td class="num">23,909</td><td class="num">50,469</td><td class="neg">-53.0%</td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3374.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3374</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3374.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3374?s=technical-analysis">精材</a></td><td class="num">326.00</td><td class="num">316.50</td><td class="neg">-2.91%</td><td class="num">9,685</td><td class="num">12,818</td><td class="neg">-24.0%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-<div class="subtable">
-      <h3>1個月新低</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
-          <tbody>
-<tr class="empty-row"><td colspan="9">今天沒有符合的標的</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <h3>6個月新高</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
+      <tbody>
+<tr class="empty-row"><td colspan="9">目前還沒掃到符合的標的</td></tr>
+      </tbody>
+    </table>
   </div>
-    
-  <section>
-    <div class="section-head">
-      <h2>前一交易日創新高/創新低驗證</h2>
-      <p>2026-12-07 創新高/創新低全部標的，對照 2026-12-08 收盤的隔日報酬</p>
-    </div>
-    <div class="legend">
-      <span><span class="badge">量增</span>該標的當時被標記為量增</span>
-    </div>
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>訊號類型</th><th>訊號日收盤</th><th>今收盤</th><th>隔日報酬</th><th>標記</th></tr></thead>
-        <tbody>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3051.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3051</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3051.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3051?s=technical-analysis">力特</a></td><td>1個月新高</td><td class="num">20.40</td><td class="num">22.40</td><td class="pos">+9.80%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/4915.TW/technical-analysis" target="_blank" rel="noopener noreferrer">4915</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/4915.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/4915?s=technical-analysis">致伸</a></td><td>12個月新低</td><td class="num">41.65</td><td class="num">44.50</td><td class="pos">+6.84%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8069.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8069</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8069.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8069?s=technical-analysis">元太</a></td><td>12個月新低</td><td class="num">119.00</td><td class="num">127.00</td><td class="pos">+6.72%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/4763.TW/technical-analysis" target="_blank" rel="noopener noreferrer">4763</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/4763.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/4763?s=technical-analysis">材料*-KY</a></td><td>12個月新低</td><td class="num">32.45</td><td class="num">34.45</td><td class="pos">+6.16%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6245.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6245</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6245.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6245?s=technical-analysis">立端</a></td><td>12個月新高</td><td class="num">107.00</td><td class="num">113.00</td><td class="pos">+5.61%</td><td><span class="badge">量增</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/9938.TW/technical-analysis" target="_blank" rel="noopener noreferrer">9938</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/9938.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/9938?s=technical-analysis">百和</a></td><td>12個月新低</td><td class="num">29.10</td><td class="num">30.60</td><td class="pos">+5.15%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3685.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3685</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3685.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3685?s=technical-analysis">元創精密</a></td><td>1個月新高</td><td class="num">32.30</td><td class="num">33.90</td><td class="pos">+4.95%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2254.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2254</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2254.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2254?s=technical-analysis">巨鎧精密-創</a></td><td>12個月新高</td><td class="num">114.50</td><td class="num">120.00</td><td class="pos">+4.80%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5490.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">5490</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5490.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5490?s=technical-analysis">同亨</a></td><td>3個月新高</td><td class="num">35.10</td><td class="num">36.40</td><td class="pos">+3.70%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/4977.TW/technical-analysis" target="_blank" rel="noopener noreferrer">4977</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/4977.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/4977?s=technical-analysis">眾達-KY</a></td><td>3個月新低</td><td class="num">123.00</td><td class="num">127.50</td><td class="pos">+3.66%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2324.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2324</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2324.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2324?s=technical-analysis">仁寶</a></td><td>12個月新低</td><td class="num">24.65</td><td class="num">25.55</td><td class="pos">+3.65%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6620.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6620</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6620.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6620?s=technical-analysis">漢達</a></td><td>3個月新低</td><td class="num">78.50</td><td class="num">81.30</td><td class="pos">+3.57%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2880.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2880</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2880.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2880?s=technical-analysis">華南金</a></td><td>3個月新低</td><td class="num">40.75</td><td class="num">42.20</td><td class="pos">+3.56%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3529.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">3529</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3529.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3529?s=technical-analysis">力旺</a></td><td>1個月新高</td><td class="num">2,850.00</td><td class="num">2,950.00</td><td class="pos">+3.51%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2376.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2376</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2376.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2376?s=technical-analysis">技嘉</a></td><td>6個月新低</td><td class="num">240.00</td><td class="num">248.00</td><td class="pos">+3.33%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/4532.TW/technical-analysis" target="_blank" rel="noopener noreferrer">4532</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/4532.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/4532?s=technical-analysis">瑞智</a></td><td>12個月新低</td><td class="num">19.65</td><td class="num">20.25</td><td class="pos">+3.05%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5864.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">5864</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5864.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5864?s=technical-analysis">致和證</a></td><td>6個月新低</td><td class="num">20.55</td><td class="num">21.15</td><td class="pos">+2.92%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8033.TW/technical-analysis" target="_blank" rel="noopener noreferrer">8033</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8033.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8033?s=technical-analysis">雷虎</a></td><td>12個月新低</td><td class="num">106.50</td><td class="num">109.50</td><td class="pos">+2.82%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/9910.TW/technical-analysis" target="_blank" rel="noopener noreferrer">9910</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/9910.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/9910?s=technical-analysis">豐泰</a></td><td>12個月新低</td><td class="num">53.60</td><td class="num">55.10</td><td class="pos">+2.80%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5314.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">5314</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5314.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5314?s=technical-analysis">世紀*</a></td><td>3個月新低</td><td class="num">18.85</td><td class="num">19.35</td><td class="pos">+2.65%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6199.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6199</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6199.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6199?s=technical-analysis">天品</a></td><td>12個月新高</td><td class="num">176.50</td><td class="num">181.00</td><td class="pos">+2.55%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2357.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2357</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2357.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2357?s=technical-analysis">華碩</a></td><td>3個月新低</td><td class="num">750.00</td><td class="num">768.00</td><td class="pos">+2.40%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1905.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1905</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1905.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1905?s=technical-analysis">華紙</a></td><td>12個月新低</td><td class="num">9.63</td><td class="num">9.80</td><td class="pos">+1.77%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6176.TW/technical-analysis" target="_blank" rel="noopener noreferrer">6176</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6176.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6176?s=technical-analysis">瑞儀</a></td><td>12個月新低</td><td class="num">71.00</td><td class="num">72.20</td><td class="pos">+1.69%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2915.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2915</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2915.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2915?s=technical-analysis">潤泰全</a></td><td>3個月新低</td><td class="num">49.60</td><td class="num">50.40</td><td class="pos">+1.61%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/9907.TW/technical-analysis" target="_blank" rel="noopener noreferrer">9907</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/9907.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/9907?s=technical-analysis">統一實</a></td><td>12個月新低</td><td class="num">12.90</td><td class="num">13.10</td><td class="pos">+1.55%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2897.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2897</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2897.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2897?s=technical-analysis">王道銀行</a></td><td>6個月新低</td><td class="num">10.00</td><td class="num">10.15</td><td class="pos">+1.50%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2882.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2882</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2882.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2882?s=technical-analysis">國泰金</a></td><td>3個月新低</td><td class="num">93.90</td><td class="num">95.30</td><td class="pos">+1.49%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2458.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2458</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2458.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2458?s=technical-analysis">義隆</a></td><td>12個月新低</td><td class="num">103.50</td><td class="num">105.00</td><td class="pos">+1.45%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2104.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2104</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2104.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2104?s=technical-analysis">國際中橡</a></td><td>12個月新低</td><td class="num">8.75</td><td class="num">8.87</td><td class="pos">+1.37%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3049.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3049</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3049.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3049?s=technical-analysis">精金</a></td><td>3個月新低</td><td class="num">9.89</td><td class="num">10.00</td><td class="pos">+1.11%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2883.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2883</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2883.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2883?s=technical-analysis">凱基金</a></td><td>3個月新低</td><td class="num">29.05</td><td class="num">29.25</td><td class="pos">+0.69%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6016.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6016</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6016.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6016?s=technical-analysis">康和證</a></td><td>6個月新低</td><td class="num">15.70</td><td class="num">15.80</td><td class="pos">+0.64%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1434.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1434</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1434.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1434?s=technical-analysis">福懋</a></td><td>6個月新低</td><td class="num">15.65</td><td class="num">15.75</td><td class="pos">+0.64%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2887.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2887</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2887.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2887?s=technical-analysis">台新新光金</a></td><td>3個月新低</td><td class="num">31.85</td><td class="num">32.00</td><td class="pos">+0.47%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5521.TW/technical-analysis" target="_blank" rel="noopener noreferrer">5521</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5521.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5521?s=technical-analysis">工信</a></td><td>6個月新高</td><td class="num">11.70</td><td class="num">11.75</td><td class="pos">+0.43%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2884.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2884</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2884.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2884?s=technical-analysis">玉山金</a></td><td>3個月新低</td><td class="num">38.35</td><td class="num">38.50</td><td class="pos">+0.39%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2905.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2905</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2905.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2905?s=technical-analysis">三商</a></td><td>12個月新低</td><td class="num">12.70</td><td class="num">12.75</td><td class="pos">+0.39%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2891.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2891</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2891.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2891?s=technical-analysis">中信金</a></td><td>6個月新低</td><td class="num">61.50</td><td class="num">61.70</td><td class="pos">+0.33%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3704.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3704</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3704.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3704?s=technical-analysis">合勤控</a></td><td>1個月新高</td><td class="num">40.40</td><td class="num">40.50</td><td class="pos">+0.25%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1101.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1101</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1101.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1101?s=technical-analysis">台泥</a></td><td>1個月新低</td><td class="num">24.35</td><td class="num">24.40</td><td class="pos">+0.21%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5871.TW/technical-analysis" target="_blank" rel="noopener noreferrer">5871</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5871.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5871?s=technical-analysis">中租-KY</a></td><td>12個月新低</td><td class="num">94.00</td><td class="num">94.10</td><td class="pos">+0.11%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8932.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8932</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8932.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8932?s=technical-analysis">智通*</a></td><td>12個月新低</td><td class="num">48.00</td><td class="num">48.00</td><td class="zero">0.00%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2881.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2881</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2881.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2881?s=technical-analysis">富邦金</a></td><td>3個月新低</td><td class="num">125.50</td><td class="num">125.50</td><td class="zero">0.00%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2889.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2889</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2889.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2889?s=technical-analysis">國票金</a></td><td>12個月新低</td><td class="num">14.15</td><td class="num">14.15</td><td class="zero">0.00%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2849.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2849</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2849.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2849?s=technical-analysis">安泰銀</a></td><td>12個月新高</td><td class="num">16.60</td><td class="num">16.55</td><td class="neg">-0.30%</td><td><span class="badge">量增</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3029.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3029</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3029.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3029?s=technical-analysis">零壹</a></td><td>12個月新高</td><td class="num">152.00</td><td class="num">151.50</td><td class="neg">-0.33%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2633.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2633</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2633.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2633?s=technical-analysis">台灣高鐵</a></td><td>6個月新低</td><td class="num">24.85</td><td class="num">24.75</td><td class="neg">-0.40%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/0055.TW/technical-analysis" target="_blank" rel="noopener noreferrer">0055</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/0055.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/0055?s=technical-analysis">元大MSCI金融</a></td><td>3個月新低</td><td class="num">40.34</td><td class="num">40.15</td><td class="neg">-0.47%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1102.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1102</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1102.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1102?s=technical-analysis">亞泥</a></td><td>3個月新低</td><td class="num">32.10</td><td class="num">31.95</td><td class="neg">-0.47%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2439.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2439</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2439.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2439?s=technical-analysis">美律</a></td><td>12個月新低</td><td class="num">57.50</td><td class="num">57.20</td><td class="neg">-0.52%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/3023.TW/technical-analysis" target="_blank" rel="noopener noreferrer">3023</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/3023.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/3023?s=technical-analysis">信邦</a></td><td>1個月新高</td><td class="num">286.00</td><td class="num">284.00</td><td class="neg">-0.70%</td><td><span class="dash">—</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2485.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2485</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2485.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2485?s=technical-analysis">兆赫</a></td><td>1個月新高</td><td class="num">37.30</td><td class="num">37.00</td><td class="neg">-0.80%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/7714.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">7714</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/7714.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/7714?s=technical-analysis">創泓科技</a></td><td>1個月新高</td><td class="num">174.00</td><td class="num">172.00</td><td class="neg">-1.15%</td><td><span class="badge">量增</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2646.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2646</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2646.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2646?s=technical-analysis">星宇航空</a></td><td>12個月新低</td><td class="num">18.45</td><td class="num">18.10</td><td class="neg">-1.90%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2886.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2886</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2886.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2886?s=technical-analysis">兆豐金</a></td><td>3個月新低</td><td class="num">46.40</td><td class="num">45.50</td><td class="neg">-1.94%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/6690.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">6690</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/6690.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/6690?s=technical-analysis">安碁資訊</a></td><td>12個月新高</td><td class="num">302.50</td><td class="num">295.00</td><td class="neg">-2.48%</td><td><span class="badge">量增</span></td></tr>
-<tr><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/8099.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">8099</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/8099.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/8099?s=technical-analysis">大世科</a></td><td>12個月新高</td><td class="num">206.00</td><td class="num">200.50</td><td class="neg">-2.67%</td><td><span class="dash">—</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/4919.TW/technical-analysis" target="_blank" rel="noopener noreferrer">4919</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/4919.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/4919?s=technical-analysis">新唐</a></td><td>1個月新高</td><td class="num">107.50</td><td class="num">103.00</td><td class="neg">-4.19%</td><td><span class="badge">量增</span></td></tr>
-<tr class="surge"><td class="market">上櫃</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/4174.TWO/technical-analysis" target="_blank" rel="noopener noreferrer">4174</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/4174.TWO/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/4174?s=technical-analysis">浩鼎</a></td><td>12個月新高</td><td class="num">86.10</td><td class="num">82.40</td><td class="neg">-4.30%</td><td><span class="badge">量增</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/5203.TW/technical-analysis" target="_blank" rel="noopener noreferrer">5203</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/5203.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/5203?s=technical-analysis">訊連</a></td><td>3個月新高</td><td class="num">61.30</td><td class="num">58.10</td><td class="neg">-5.22%</td><td><span class="badge">量增</span></td></tr>
-<tr class="surge"><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/1589.TW/technical-analysis" target="_blank" rel="noopener noreferrer">1589</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/1589.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/1589?s=technical-analysis">永冠-KY</a></td><td>12個月新低</td><td class="num">5.54</td><td class="num">—</td><td class="dash">—</td><td><span class="badge">量增</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
+</div>
+<div class="subtable">
+  <h3>3個月新高</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
+      <tbody>
+<tr class="empty-row"><td colspan="9">目前還沒掃到符合的標的</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="subtable">
+  <h3>1個月新高</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
+      <tbody>
+<tr class="empty-row"><td colspan="9">目前還沒掃到符合的標的</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></div>
+<div class="group"><h2>創新低（目前為止）</h2><p class="legend">5日均量 &ge; 100張 且 本日成交量 &gt; 1000張，只標最長符合區間</p><p class="legend">量增 &gt; 前5日均量 1.3倍者已 <span style="background:var(--surge-soft);box-shadow:inset 3px 0 0 var(--surge-border);padding:1px 6px;">highlight</span></p><div class="subtable">
+  <h3>12個月新低</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
+      <tbody>
+<tr class="empty-row"><td colspan="9">目前還沒掃到符合的標的</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="subtable">
+  <h3>6個月新低</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
+      <tbody>
+<tr class="empty-row"><td colspan="9">目前還沒掃到符合的標的</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="subtable">
+  <h3>3個月新低</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
+      <tbody>
+<tr class="empty-row"><td colspan="9">目前還沒掃到符合的標的</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="subtable">
+  <h3>1個月新低</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th></tr></thead>
+      <tbody>
+<tr class="empty-row"><td colspan="9">目前還沒掃到符合的標的</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></div>
   </div>
 
   <div class="panel" id="panel-breakout" role="tabpanel" aria-labelledby="tab-breakout">
-    <section>
-      <div class="section-head">
-        <h2>今日訊號 — 突破盤整</h2>
-        <p>前20個交易日收盤高低差 &le; 10%，今日收盤站上盤整高點 &ge; 3%，且量增 &gt; 前5日均量 1.3倍</p>
-      </div>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th><th>盤整期間最高</th><th>突破幅度</th></tr></thead>
-          <tbody>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2254.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2254</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2254.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2254?s=technical-analysis">巨鎧精密-創</a></td><td class="num">114.50</td><td class="num">120.00</td><td class="pos">+4.80%</td><td class="num">3,917</td><td class="num">2,898</td><td class="pos">+35.0%</td><td class="num">114.50</td><td class="pos">+4.80%</td></tr>
-<tr><td class="market">上市</td><td class="num"><a class="stock-link" href="https://tw.stock.yahoo.com/quote/2501.TW/technical-analysis" target="_blank" rel="noopener noreferrer">2501</a></td><td class="name"><a class="stock-link chart-hover" href="https://tw.stock.yahoo.com/quote/2501.TW/technical-analysis" target="_blank" rel="noopener noreferrer" data-chart-url="https://www.cmoney.tw/forum/stock/2501?s=technical-analysis">國建</a></td><td class="num">21.45</td><td class="num">22.35</td><td class="pos">+4.20%</td><td class="num">3,082</td><td class="num">1,357</td><td class="pos">+127.0%</td><td class="num">21.65</td><td class="pos">+3.23%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-    
-  <section>
-    <div class="section-head">
-      <h2>前一交易日突破盤整驗證</h2>
-      <p>無前一交易日存檔資料</p>
+    <p class="legend">前20個交易日收盤高低差 &le; 10%，今日收盤站上盤整高點 &ge; 3%，且量增 &gt; 前5日均量 1.3倍</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>市場</th><th>代號</th><th>名稱</th><th>前日收盤</th><th>今日收盤</th><th>漲跌幅</th><th>今日成交量</th><th>5日均量</th><th>成交量漲幅</th><th>盤整期間最高</th><th>突破幅度</th></tr></thead>
+        <tbody>
+<tr class="empty-row"><td colspan="11">目前還沒掃到符合的標的</td></tr>
+        </tbody>
+      </table>
     </div>
-    <p style="color:var(--muted);font-size:13px;">找不到前一個交易日的報告存檔（可能是第一次執行，或該日突破盤整清單為空），明天開始會自動累積。</p>
-  </section>
   </div>
 
-  <p class="note">tw-golden-cross-scanner · 自動產生 · 最後更新 2026-12-08 · 資料來源 FinMind</p>
+  <p class="note">這是掃描過程中的即時進度頁，完成後會自動換成含 base 清單篩選與隔日驗證的完整報告。</p>
 </div>
 <script>
 function switchTab(name) {
