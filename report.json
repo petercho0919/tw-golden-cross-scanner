@@ -2501,17 +2501,6 @@
     "forward_return_pct": -1.27
    },
    {
-    "stock_id": "2548",
-    "stock_name": "華固",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新高",
-    "signal_date": "2026-12-10",
-    "signal_close": 101,
-    "today_close": 99.2,
-    "forward_return_pct": -1.78
-   },
-   {
     "stock_id": "3596",
     "stock_name": "智易",
     "type": "twse",
@@ -2554,17 +2543,6 @@
     "signal_close": 18.25,
     "today_close": 17.8,
     "forward_return_pct": -2.47
-   },
-   {
-    "stock_id": "2504",
-    "stock_name": "國產",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-10",
-    "signal_close": 32.7,
-    "today_close": 31.8,
-    "forward_return_pct": -2.75
    },
    {
     "stock_id": "1229",
@@ -2631,17 +2609,6 @@
     "signal_close": 674,
     "today_close": 649,
     "forward_return_pct": -3.71
-   },
-   {
-    "stock_id": "2501",
-    "stock_name": "國建",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "3個月新高",
-    "signal_date": "2026-12-10",
-    "signal_close": 22.85,
-    "today_close": 22,
-    "forward_return_pct": -3.72
    },
    {
     "stock_id": "5388",
@@ -2975,6 +2942,42 @@
     "note": "查無今日收盤資料（可能停牌或當天非交易日）"
    },
    {
+    "stock_id": "2548",
+    "stock_name": "華固",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新高",
+    "signal_date": "2026-12-10",
+    "signal_close": 101,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "2501",
+    "stock_name": "國建",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "3個月新高",
+    "signal_date": "2026-12-10",
+    "signal_close": 22.85,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "2504",
+    "stock_name": "國產",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-10",
+    "signal_close": 32.7,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
     "stock_id": "2542",
     "stock_name": "興富發",
     "type": "twse",
@@ -3126,5 +3129,5 @@
    }
   ]
  },
- "generated_at": "2026-12-12 14:55"
+ "generated_at": "2026-12-13 13:38"
 }
