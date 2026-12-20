@@ -2763,6 +2763,17 @@
     "forward_return_pct": 2.06
    },
    {
+    "stock_id": "3706",
+    "stock_name": "神達",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-17",
+    "signal_close": 64,
+    "today_close": 65.3,
+    "forward_return_pct": 2.03
+   },
+   {
     "stock_id": "6277",
     "stock_name": "宏正",
     "type": "twse",
@@ -2893,6 +2904,17 @@
     "signal_close": 13.35,
     "today_close": 13.45,
     "forward_return_pct": 0.75
+   },
+   {
+    "stock_id": "3702",
+    "stock_name": "大聯大",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-17",
+    "signal_close": 84.7,
+    "today_close": 85.2,
+    "forward_return_pct": 0.59
    },
    {
     "stock_id": "2345",
@@ -3049,6 +3071,17 @@
     "forward_return_pct": -1.37
    },
    {
+    "stock_id": "3653",
+    "stock_name": "健策",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-17",
+    "signal_close": 5505,
+    "today_close": 5425,
+    "forward_return_pct": -1.45
+   },
+   {
     "stock_id": "6425",
     "stock_name": "易發",
     "type": "tpex",
@@ -3113,6 +3146,17 @@
     "signal_close": 87.9,
     "today_close": 85.5,
     "forward_return_pct": -2.73
+   },
+   {
+    "stock_id": "3704",
+    "stock_name": "合勤控",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新高",
+    "signal_date": "2026-12-17",
+    "signal_close": 47.6,
+    "today_close": 46.25,
+    "forward_return_pct": -2.84
    },
    {
     "stock_id": "2332",
@@ -3265,54 +3309,6 @@
     "signal_type": "12個月新低",
     "signal_date": "2026-04-02",
     "signal_close": 5.54,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3702",
-    "stock_name": "大聯大",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-17",
-    "signal_close": 84.7,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3704",
-    "stock_name": "合勤控",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新高",
-    "signal_date": "2026-12-17",
-    "signal_close": 47.6,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3706",
-    "stock_name": "神達",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-17",
-    "signal_close": 64,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3653",
-    "stock_name": "健策",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-17",
-    "signal_close": 5505,
     "today_close": null,
     "forward_return_pct": null,
     "note": "查無今日收盤資料（可能停牌或當天非交易日）"
@@ -3789,5 +3785,5 @@
    }
   ]
  },
- "generated_at": "2026-12-20 03:13"
+ "generated_at": "2026-12-21 03:31"
 }
