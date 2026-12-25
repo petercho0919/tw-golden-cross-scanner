@@ -1998,28 +1998,6 @@
     "forward_return_pct": 5.76
    },
    {
-    "stock_id": "6715",
-    "stock_name": "嘉基",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 177.5,
-    "today_close": 186,
-    "forward_return_pct": 4.79
-   },
-   {
-    "stock_id": "6672",
-    "stock_name": "騰輝電子-KY",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 302,
-    "today_close": 312.5,
-    "forward_return_pct": 3.48
-   },
-   {
     "stock_id": "8039",
     "stock_name": "台虹",
     "type": "twse",
@@ -2095,17 +2073,6 @@
     "signal_close": 56.3,
     "today_close": 57.6,
     "forward_return_pct": 2.31
-   },
-   {
-    "stock_id": "6706",
-    "stock_name": "惠特",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 82.5,
-    "today_close": 84.4,
-    "forward_return_pct": 2.3
    },
    {
     "stock_id": "6472",
@@ -2482,28 +2449,6 @@
     "forward_return_pct": -5.05
    },
    {
-    "stock_id": "6752",
-    "stock_name": "叡揚",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 139.5,
-    "today_close": 131,
-    "forward_return_pct": -6.09
-   },
-   {
-    "stock_id": "6901",
-    "stock_name": "鑽石投資",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 14.35,
-    "today_close": 13.45,
-    "forward_return_pct": -6.27
-   },
-   {
     "stock_id": "6183",
     "stock_name": "關貿",
     "type": "twse",
@@ -2555,6 +2500,66 @@
     "signal_type": "12個月新低",
     "signal_date": "2026-04-02",
     "signal_close": 5.54,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "6901",
+    "stock_name": "鑽石投資",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 14.35,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "6706",
+    "stock_name": "惠特",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 82.5,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "6672",
+    "stock_name": "騰輝電子-KY",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 302,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "6715",
+    "stock_name": "嘉基",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 177.5,
+    "today_close": null,
+    "forward_return_pct": null,
+    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+   },
+   {
+    "stock_id": "6752",
+    "stock_name": "叡揚",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 139.5,
     "today_close": null,
     "forward_return_pct": null,
     "note": "查無今日收盤資料（可能停牌或當天非交易日）"
@@ -3597,5 +3602,5 @@
    }
   ]
  },
- "generated_at": "2026-12-25 04:53"
+ "generated_at": "2026-12-26 04:49"
 }
