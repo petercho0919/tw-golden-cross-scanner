@@ -1932,6 +1932,17 @@
     "forward_return_pct": 9.95
    },
    {
+    "stock_id": "3017",
+    "stock_name": "奇鋐",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 2115,
+    "today_close": 2325,
+    "forward_return_pct": 9.93
+   },
+   {
     "stock_id": "5353",
     "stock_name": "台林",
     "type": "tpex",
@@ -1941,6 +1952,28 @@
     "signal_close": 31.75,
     "today_close": 34.8,
     "forward_return_pct": 9.61
+   },
+   {
+    "stock_id": "3036",
+    "stock_name": "文曄",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 198,
+    "today_close": 214.5,
+    "forward_return_pct": 8.33
+   },
+   {
+    "stock_id": "3702",
+    "stock_name": "大聯大",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 87.5,
+    "today_close": 94.7,
+    "forward_return_pct": 8.23
    },
    {
     "stock_id": "5388",
@@ -1987,6 +2020,17 @@
     "forward_return_pct": 6.09
    },
    {
+    "stock_id": "3447",
+    "stock_name": "展達",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 23.1,
+    "today_close": 24.5,
+    "forward_return_pct": 6.06
+   },
+   {
     "stock_id": "6620",
     "stock_name": "漢達",
     "type": "tpex",
@@ -1996,6 +2040,116 @@
     "signal_close": 76.4,
     "today_close": 80.8,
     "forward_return_pct": 5.76
+   },
+   {
+    "stock_id": "2474",
+    "stock_name": "可成",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 190,
+    "today_close": 200.5,
+    "forward_return_pct": 5.53
+   },
+   {
+    "stock_id": "3037",
+    "stock_name": "欣興",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 532,
+    "today_close": 561,
+    "forward_return_pct": 5.45
+   },
+   {
+    "stock_id": "2383",
+    "stock_name": "台光電",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 3090,
+    "today_close": 3250,
+    "forward_return_pct": 5.18
+   },
+   {
+    "stock_id": "4927",
+    "stock_name": "泰鼎-KY",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 31.8,
+    "today_close": 33.4,
+    "forward_return_pct": 5.03
+   },
+   {
+    "stock_id": "6715",
+    "stock_name": "嘉基",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 177.5,
+    "today_close": 186,
+    "forward_return_pct": 4.79
+   },
+   {
+    "stock_id": "3324",
+    "stock_name": "雙鴻",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 759,
+    "today_close": 795,
+    "forward_return_pct": 4.74
+   },
+   {
+    "stock_id": "2368",
+    "stock_name": "金像電",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 587,
+    "today_close": 612,
+    "forward_return_pct": 4.26
+   },
+   {
+    "stock_id": "3026",
+    "stock_name": "禾伸堂",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 301.5,
+    "today_close": 313,
+    "forward_return_pct": 3.81
+   },
+   {
+    "stock_id": "3374",
+    "stock_name": "精材",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 240,
+    "today_close": 248.5,
+    "forward_return_pct": 3.54
+   },
+   {
+    "stock_id": "6672",
+    "stock_name": "騰輝電子-KY",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 302,
+    "today_close": 312.5,
+    "forward_return_pct": 3.48
    },
    {
     "stock_id": "8039",
@@ -2053,6 +2207,28 @@
     "forward_return_pct": 2.92
    },
    {
+    "stock_id": "3706",
+    "stock_name": "神達",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 73,
+    "today_close": 75.1,
+    "forward_return_pct": 2.88
+   },
+   {
+    "stock_id": "2360",
+    "stock_name": "致茂",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 870,
+    "today_close": 894,
+    "forward_return_pct": 2.76
+   },
+   {
     "stock_id": "8021",
     "stock_name": "尖點",
     "type": "twse",
@@ -2062,6 +2238,17 @@
     "signal_close": 192,
     "today_close": 197,
     "forward_return_pct": 2.6
+   },
+   {
+    "stock_id": "4155",
+    "stock_name": "訊映",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 19.25,
+    "today_close": 19.7,
+    "forward_return_pct": 2.34
    },
    {
     "stock_id": "8926",
@@ -2075,6 +2262,17 @@
     "forward_return_pct": 2.31
    },
    {
+    "stock_id": "6706",
+    "stock_name": "惠特",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 82.5,
+    "today_close": 84.4,
+    "forward_return_pct": 2.3
+   },
+   {
     "stock_id": "6472",
     "stock_name": "保瑞",
     "type": "tpex",
@@ -2086,6 +2284,50 @@
     "forward_return_pct": 2.28
    },
    {
+    "stock_id": "2382",
+    "stock_name": "廣達",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 289.5,
+    "today_close": 296,
+    "forward_return_pct": 2.25
+   },
+   {
+    "stock_id": "2890",
+    "stock_name": "永豐金",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 31.95,
+    "today_close": 32.65,
+    "forward_return_pct": 2.19
+   },
+   {
+    "stock_id": "2486",
+    "stock_name": "一詮",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 115,
+    "today_close": 117.5,
+    "forward_return_pct": 2.17
+   },
+   {
+    "stock_id": "2548",
+    "stock_name": "華固",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 115,
+    "today_close": 117.5,
+    "forward_return_pct": 2.17
+   },
+   {
     "stock_id": "6274",
     "stock_name": "台燿",
     "type": "tpex",
@@ -2095,6 +2337,39 @@
     "signal_close": 509,
     "today_close": 520,
     "forward_return_pct": 2.16
+   },
+   {
+    "stock_id": "1569",
+    "stock_name": "濱川",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 57.7,
+    "today_close": 58.9,
+    "forward_return_pct": 2.08
+   },
+   {
+    "stock_id": "2451",
+    "stock_name": "創見",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 291.5,
+    "today_close": 297.5,
+    "forward_return_pct": 2.06
+   },
+   {
+    "stock_id": "7765",
+    "stock_name": "中華資安",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 675,
+    "today_close": 688,
+    "forward_return_pct": 1.93
    },
    {
     "stock_id": "5475",
@@ -2119,6 +2394,39 @@
     "forward_return_pct": 1.82
    },
    {
+    "stock_id": "3167",
+    "stock_name": "大量",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 474.5,
+    "today_close": 483,
+    "forward_return_pct": 1.79
+   },
+   {
+    "stock_id": "3211",
+    "stock_name": "順達",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 146.5,
+    "today_close": 149,
+    "forward_return_pct": 1.71
+   },
+   {
+    "stock_id": "2504",
+    "stock_name": "國產",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 33,
+    "today_close": 33.5,
+    "forward_return_pct": 1.52
+   },
+   {
     "stock_id": "6199",
     "stock_name": "天品",
     "type": "tpex",
@@ -2130,6 +2438,17 @@
     "forward_return_pct": 1.33
    },
    {
+    "stock_id": "4939",
+    "stock_name": "亞電",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 37.1,
+    "today_close": 37.55,
+    "forward_return_pct": 1.21
+   },
+   {
     "stock_id": "6234",
     "stock_name": "高僑",
     "type": "tpex",
@@ -2138,6 +2457,17 @@
     "signal_date": "2026-12-23",
     "signal_close": 33.2,
     "today_close": 33.6,
+    "forward_return_pct": 1.2
+   },
+   {
+    "stock_id": "2101",
+    "stock_name": "南港",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 24.9,
+    "today_close": 25.2,
     "forward_return_pct": 1.2
    },
    {
@@ -2152,6 +2482,17 @@
     "forward_return_pct": 1.16
    },
    {
+    "stock_id": "2104",
+    "stock_name": "國際中橡",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 7.89,
+    "today_close": 7.98,
+    "forward_return_pct": 1.14
+   },
+   {
     "stock_id": "9939",
     "stock_name": "宏全",
     "type": "twse",
@@ -2161,6 +2502,39 @@
     "signal_close": 136.5,
     "today_close": 138,
     "forward_return_pct": 1.1
+   },
+   {
+    "stock_id": "1308",
+    "stock_name": "亞聚",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 10.65,
+    "today_close": 10.75,
+    "forward_return_pct": 0.94
+   },
+   {
+    "stock_id": "6727",
+    "stock_name": "亞泰金屬",
+    "type": "tpex",
+    "is_surge": true,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 225,
+    "today_close": 227,
+    "forward_return_pct": 0.89
+   },
+   {
+    "stock_id": "0055",
+    "stock_name": "元大MSCI金融",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 37.63,
+    "today_close": 37.96,
+    "forward_return_pct": 0.88
    },
    {
     "stock_id": "8150",
@@ -2174,6 +2548,28 @@
     "forward_return_pct": 0.85
    },
    {
+    "stock_id": "3189",
+    "stock_name": "景碩",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 354.5,
+    "today_close": 357.5,
+    "forward_return_pct": 0.85
+   },
+   {
+    "stock_id": "4147",
+    "stock_name": "中裕",
+    "type": "tpex",
+    "is_surge": true,
+    "signal_type": "3個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 72.4,
+    "today_close": 73,
+    "forward_return_pct": 0.83
+   },
+   {
     "stock_id": "8028",
     "stock_name": "昇陽半導體",
     "type": "twse",
@@ -2183,6 +2579,28 @@
     "signal_close": 127.5,
     "today_close": 128.5,
     "forward_return_pct": 0.78
+   },
+   {
+    "stock_id": "1709",
+    "stock_name": "和益",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 32.1,
+    "today_close": 32.35,
+    "forward_return_pct": 0.78
+   },
+   {
+    "stock_id": "4958",
+    "stock_name": "臻鼎-KY",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 260.5,
+    "today_close": 262.5,
+    "forward_return_pct": 0.77
    },
    {
     "stock_id": "6217",
@@ -2196,6 +2614,17 @@
     "forward_return_pct": 0.64
    },
    {
+    "stock_id": "1904",
+    "stock_name": "正隆",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 18.85,
+    "today_close": 18.95,
+    "forward_return_pct": 0.53
+   },
+   {
     "stock_id": "6589",
     "stock_name": "台康生技",
     "type": "tpex",
@@ -2205,6 +2634,17 @@
     "signal_close": 48.9,
     "today_close": 49.15,
     "forward_return_pct": 0.51
+   },
+   {
+    "stock_id": "4991",
+    "stock_name": "環宇-KY",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 208.5,
+    "today_close": 209.5,
+    "forward_return_pct": 0.48
    },
    {
     "stock_id": "8272",
@@ -2218,6 +2658,28 @@
     "forward_return_pct": 0.45
    },
    {
+    "stock_id": "3665",
+    "stock_name": "貿聯-KY",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 1145,
+    "today_close": 1150,
+    "forward_return_pct": 0.44
+   },
+   {
+    "stock_id": "2845",
+    "stock_name": "遠東銀",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 11.35,
+    "today_close": 11.4,
+    "forward_return_pct": 0.44
+   },
+   {
     "stock_id": "6173",
     "stock_name": "信昌電",
     "type": "tpex",
@@ -2229,6 +2691,28 @@
     "forward_return_pct": 0.39
    },
    {
+    "stock_id": "2455",
+    "stock_name": "全新",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 266.5,
+    "today_close": 267.5,
+    "forward_return_pct": 0.38
+   },
+   {
+    "stock_id": "2897",
+    "stock_name": "王道銀行",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 9.44,
+    "today_close": 9.47,
+    "forward_return_pct": 0.32
+   },
+   {
     "stock_id": "9958",
     "stock_name": "世紀鋼",
     "type": "twse",
@@ -2238,6 +2722,50 @@
     "signal_close": 64.4,
     "today_close": 64.6,
     "forward_return_pct": 0.31
+   },
+   {
+    "stock_id": "3050",
+    "stock_name": "鈺德",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 9.97,
+    "today_close": 10,
+    "forward_return_pct": 0.3
+   },
+   {
+    "stock_id": "4989",
+    "stock_name": "榮科",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 34.1,
+    "today_close": 34.2,
+    "forward_return_pct": 0.29
+   },
+   {
+    "stock_id": "2646",
+    "stock_name": "星宇航空",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 17.1,
+    "today_close": 17.15,
+    "forward_return_pct": 0.29
+   },
+   {
+    "stock_id": "1795",
+    "stock_name": "美時",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 183,
+    "today_close": 183.5,
+    "forward_return_pct": 0.27
    },
    {
     "stock_id": "6214",
@@ -2295,6 +2823,17 @@
     "forward_return_pct": 0.13
    },
    {
+    "stock_id": "4105",
+    "stock_name": "東洋",
+    "type": "tpex",
+    "is_surge": true,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 91.9,
+    "today_close": 92,
+    "forward_return_pct": 0.11
+   },
+   {
     "stock_id": "6226",
     "stock_name": "光鼎",
     "type": "twse",
@@ -2306,6 +2845,94 @@
     "forward_return_pct": 0
    },
    {
+    "stock_id": "1802",
+    "stock_name": "台玻",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 50,
+    "today_close": 50,
+    "forward_return_pct": 0
+   },
+   {
+    "stock_id": "1303",
+    "stock_name": "南亞",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 183.5,
+    "today_close": 183.5,
+    "forward_return_pct": 0
+   },
+   {
+    "stock_id": "3624",
+    "stock_name": "光頡",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "1個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 83.3,
+    "today_close": 83.3,
+    "forward_return_pct": 0
+   },
+   {
+    "stock_id": "3596",
+    "stock_name": "智易",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "6個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 208,
+    "today_close": 208,
+    "forward_return_pct": 0
+   },
+   {
+    "stock_id": "3558",
+    "stock_name": "神準",
+    "type": "tpex",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 131.5,
+    "today_close": 131.5,
+    "forward_return_pct": 0
+   },
+   {
+    "stock_id": "4167",
+    "stock_name": "松瑞藥",
+    "type": "tpex",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 17.9,
+    "today_close": 17.9,
+    "forward_return_pct": 0
+   },
+   {
+    "stock_id": "2801",
+    "stock_name": "彰銀",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 23,
+    "today_close": 22.95,
+    "forward_return_pct": -0.22
+   },
+   {
+    "stock_id": "2892",
+    "stock_name": "第一金",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 32.65,
+    "today_close": 32.55,
+    "forward_return_pct": -0.31
+   },
+   {
     "stock_id": "6446",
     "stock_name": "藥華藥",
     "type": "tpex",
@@ -2315,6 +2942,17 @@
     "signal_close": 1445,
     "today_close": 1440,
     "forward_return_pct": -0.35
+   },
+   {
+    "stock_id": "3005",
+    "stock_name": "神基",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 123,
+    "today_close": 122.5,
+    "forward_return_pct": -0.41
    },
    {
     "stock_id": "6187",
@@ -2350,6 +2988,28 @@
     "forward_return_pct": -0.62
    },
    {
+    "stock_id": "2884",
+    "stock_name": "玉山金",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 37,
+    "today_close": 36.7,
+    "forward_return_pct": -0.81
+   },
+   {
+    "stock_id": "4904",
+    "stock_name": "遠傳",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 102,
+    "today_close": 101,
+    "forward_return_pct": -0.98
+   },
+   {
     "stock_id": "6898",
     "stock_name": "程曦資訊",
     "type": "tpex",
@@ -2383,6 +3043,28 @@
     "forward_return_pct": -1.4
    },
    {
+    "stock_id": "2634",
+    "stock_name": "漢翔",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 56.9,
+    "today_close": 56.1,
+    "forward_return_pct": -1.41
+   },
+   {
+    "stock_id": "2419",
+    "stock_name": "仲琦",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 25.05,
+    "today_close": 24.65,
+    "forward_return_pct": -1.6
+   },
+   {
     "stock_id": "5202",
     "stock_name": "力新",
     "type": "tpex",
@@ -2394,6 +3076,72 @@
     "forward_return_pct": -1.74
    },
    {
+    "stock_id": "3023",
+    "stock_name": "信邦",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 315,
+    "today_close": 309.5,
+    "forward_return_pct": -1.75
+   },
+   {
+    "stock_id": "1416",
+    "stock_name": "廣豐",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 13.7,
+    "today_close": 13.45,
+    "forward_return_pct": -1.82
+   },
+   {
+    "stock_id": "3701",
+    "stock_name": "大眾控",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 48,
+    "today_close": 47.1,
+    "forward_return_pct": -1.87
+   },
+   {
+    "stock_id": "1815",
+    "stock_name": "富喬",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 88.6,
+    "today_close": 86.9,
+    "forward_return_pct": -1.92
+   },
+   {
+    "stock_id": "7547",
+    "stock_name": "碩網",
+    "type": "tpex",
+    "is_surge": true,
+    "signal_type": "6個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 74.6,
+    "today_close": 73,
+    "forward_return_pct": -2.14
+   },
+   {
+    "stock_id": "3704",
+    "stock_name": "合勤控",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 55.9,
+    "today_close": 54.7,
+    "forward_return_pct": -2.15
+   },
+   {
     "stock_id": "9921",
     "stock_name": "巨大",
     "type": "twse",
@@ -2403,6 +3151,50 @@
     "signal_close": 94.7,
     "today_close": 92.5,
     "forward_return_pct": -2.32
+   },
+   {
+    "stock_id": "2408",
+    "stock_name": "南亞科",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "1個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 276.5,
+    "today_close": 270,
+    "forward_return_pct": -2.35
+   },
+   {
+    "stock_id": "2426",
+    "stock_name": "鼎元",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "3個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 54.2,
+    "today_close": 52.8,
+    "forward_return_pct": -2.58
+   },
+   {
+    "stock_id": "2645",
+    "stock_name": "長榮航太",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "3個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 178,
+    "today_close": 173,
+    "forward_return_pct": -2.81
+   },
+   {
+    "stock_id": "2379",
+    "stock_name": "瑞昱",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "6個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 856,
+    "today_close": 830,
+    "forward_return_pct": -3.04
    },
    {
     "stock_id": "6548",
@@ -2427,6 +3219,17 @@
     "forward_return_pct": -3.75
    },
    {
+    "stock_id": "3081",
+    "stock_name": "聯亞",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "6個月新低",
+    "signal_date": "2026-12-23",
+    "signal_close": 1345,
+    "today_close": 1285,
+    "forward_return_pct": -4.46
+   },
+   {
     "stock_id": "6614",
     "stock_name": "資拓宏宇",
     "type": "twse",
@@ -2449,6 +3252,50 @@
     "forward_return_pct": -5.05
    },
    {
+    "stock_id": "2349",
+    "stock_name": "錸德",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 9.51,
+    "today_close": 9.03,
+    "forward_return_pct": -5.05
+   },
+   {
+    "stock_id": "3694",
+    "stock_name": "海華",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 44.55,
+    "today_close": 42,
+    "forward_return_pct": -5.72
+   },
+   {
+    "stock_id": "6752",
+    "stock_name": "叡揚",
+    "type": "tpex",
+    "is_surge": false,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 139.5,
+    "today_close": 131,
+    "forward_return_pct": -6.09
+   },
+   {
+    "stock_id": "6901",
+    "stock_name": "鑽石投資",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 14.35,
+    "today_close": 13.45,
+    "forward_return_pct": -6.27
+   },
+   {
     "stock_id": "6183",
     "stock_name": "關貿",
     "type": "twse",
@@ -2458,6 +3305,28 @@
     "signal_close": 128,
     "today_close": 119,
     "forward_return_pct": -7.03
+   },
+   {
+    "stock_id": "2471",
+    "stock_name": "資通",
+    "type": "twse",
+    "is_surge": false,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 102,
+    "today_close": 94.3,
+    "forward_return_pct": -7.55
+   },
+   {
+    "stock_id": "2485",
+    "stock_name": "兆赫",
+    "type": "twse",
+    "is_surge": true,
+    "signal_type": "1個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 38,
+    "today_close": 35.05,
+    "forward_return_pct": -7.76
    },
    {
     "stock_id": "6550",
@@ -2482,6 +3351,17 @@
     "forward_return_pct": -9.87
    },
    {
+    "stock_id": "7714",
+    "stock_name": "創泓科技",
+    "type": "tpex",
+    "is_surge": true,
+    "signal_type": "12個月新高",
+    "signal_date": "2026-12-23",
+    "signal_close": 272,
+    "today_close": 245,
+    "forward_return_pct": -9.93
+   },
+   {
     "stock_id": "6263",
     "stock_name": "普萊德",
     "type": "tpex",
@@ -2493,126 +3373,6 @@
     "forward_return_pct": -9.94
    },
    {
-    "stock_id": "1589",
-    "stock_name": "永冠-KY",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-04-02",
-    "signal_close": 5.54,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "6901",
-    "stock_name": "鑽石投資",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 14.35,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "6706",
-    "stock_name": "惠特",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 82.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "6672",
-    "stock_name": "騰輝電子-KY",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 302,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "6715",
-    "stock_name": "嘉基",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 177.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "6752",
-    "stock_name": "叡揚",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 139.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "6727",
-    "stock_name": "亞泰金屬",
-    "type": "tpex",
-    "is_surge": true,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 225,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "7714",
-    "stock_name": "創泓科技",
-    "type": "tpex",
-    "is_surge": true,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 272,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "7547",
-    "stock_name": "碩網",
-    "type": "tpex",
-    "is_surge": true,
-    "signal_type": "6個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 74.6,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "7765",
-    "stock_name": "中華資安",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 675,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
     "stock_id": "6910",
     "stock_name": "德鴻",
     "type": "tpex",
@@ -2620,858 +3380,17 @@
     "signal_type": "6個月新高",
     "signal_date": "2026-12-23",
     "signal_close": 31.2,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+    "today_close": 28.1,
+    "forward_return_pct": -9.94
    },
    {
-    "stock_id": "1795",
-    "stock_name": "美時",
+    "stock_id": "1589",
+    "stock_name": "永冠-KY",
     "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 183,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "1802",
-    "stock_name": "台玻",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 50,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2101",
-    "stock_name": "南港",
-    "type": "twse",
-    "is_surge": false,
+    "is_surge": true,
     "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 24.9,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2104",
-    "stock_name": "國際中橡",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 7.89,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "1815",
-    "stock_name": "富喬",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 88.6,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "1904",
-    "stock_name": "正隆",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 18.85,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "1709",
-    "stock_name": "和益",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 32.1,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "1569",
-    "stock_name": "濱川",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 57.7,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2408",
-    "stock_name": "南亞科",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 276.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2379",
-    "stock_name": "瑞昱",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 856,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2382",
-    "stock_name": "廣達",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 289.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2383",
-    "stock_name": "台光電",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 3090,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2451",
-    "stock_name": "創見",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 291.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2455",
-    "stock_name": "全新",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 266.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2419",
-    "stock_name": "仲琦",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 25.05,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2426",
-    "stock_name": "鼎元",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 54.2,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2368",
-    "stock_name": "金像電",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 587,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2360",
-    "stock_name": "致茂",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 870,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2349",
-    "stock_name": "錸德",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 9.51,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "0055",
-    "stock_name": "元大MSCI金融",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 37.63,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "1416",
-    "stock_name": "廣豐",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 13.7,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "1303",
-    "stock_name": "南亞",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 183.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "1308",
-    "stock_name": "亞聚",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 10.65,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3694",
-    "stock_name": "海華",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 44.55,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3701",
-    "stock_name": "大眾控",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 48,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3702",
-    "stock_name": "大聯大",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 87.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3704",
-    "stock_name": "合勤控",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 55.9,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3706",
-    "stock_name": "神達",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 73,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3665",
-    "stock_name": "貿聯-KY",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 1145,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4155",
-    "stock_name": "訊映",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 19.25,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4147",
-    "stock_name": "中裕",
-    "type": "tpex",
-    "is_surge": true,
-    "signal_type": "3個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 72.4,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4105",
-    "stock_name": "東洋",
-    "type": "tpex",
-    "is_surge": true,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 91.9,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3624",
-    "stock_name": "光頡",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "1個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 83.3,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3447",
-    "stock_name": "展達",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 23.1,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3596",
-    "stock_name": "智易",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "6個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 208,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3558",
-    "stock_name": "神準",
-    "type": "tpex",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 131.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4904",
-    "stock_name": "遠傳",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 102,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4958",
-    "stock_name": "臻鼎-KY",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 260.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4989",
-    "stock_name": "榮科",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 34.1,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4991",
-    "stock_name": "環宇-KY",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 208.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4927",
-    "stock_name": "泰鼎-KY",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 31.8,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4939",
-    "stock_name": "亞電",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 37.1,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "4167",
-    "stock_name": "松瑞藥",
-    "type": "tpex",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 17.9,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2801",
-    "stock_name": "彰銀",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 23,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2845",
-    "stock_name": "遠東銀",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 11.35,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2884",
-    "stock_name": "玉山金",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 37,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3005",
-    "stock_name": "神基",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 123,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2890",
-    "stock_name": "永豐金",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 31.95,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2892",
-    "stock_name": "第一金",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 32.65,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2897",
-    "stock_name": "王道銀行",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 9.44,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2485",
-    "stock_name": "兆赫",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 38,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2486",
-    "stock_name": "一詮",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 115,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2471",
-    "stock_name": "資通",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 102,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2474",
-    "stock_name": "可成",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 190,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2634",
-    "stock_name": "漢翔",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 56.9,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2645",
-    "stock_name": "長榮航太",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "3個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 178,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2646",
-    "stock_name": "星宇航空",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 17.1,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2504",
-    "stock_name": "國產",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 33,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "2548",
-    "stock_name": "華固",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 115,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3211",
-    "stock_name": "順達",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 146.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3167",
-    "stock_name": "大量",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 474.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3189",
-    "stock_name": "景碩",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 354.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3374",
-    "stock_name": "精材",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 240,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3324",
-    "stock_name": "雙鴻",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "12個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 759,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3036",
-    "stock_name": "文曄",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 198,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3037",
-    "stock_name": "欣興",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 532,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3017",
-    "stock_name": "奇鋐",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "3個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 2115,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3023",
-    "stock_name": "信邦",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 315,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3026",
-    "stock_name": "禾伸堂",
-    "type": "twse",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 301.5,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3081",
-    "stock_name": "聯亞",
-    "type": "tpex",
-    "is_surge": false,
-    "signal_type": "6個月新低",
-    "signal_date": "2026-12-23",
-    "signal_close": 1345,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
-    "stock_id": "3050",
-    "stock_name": "鈺德",
-    "type": "twse",
-    "is_surge": true,
-    "signal_type": "1個月新高",
-    "signal_date": "2026-12-23",
-    "signal_close": 9.97,
+    "signal_date": "2026-04-02",
+    "signal_close": 5.54,
     "today_close": null,
     "forward_return_pct": null,
     "note": "查無今日收盤資料（可能停牌或當天非交易日）"
@@ -3581,26 +3500,24 @@
   "count": 2,
   "results": [
    {
-    "stock_id": "3205",
-    "stock_name": "佰研",
-    "type": "tpex",
-    "signal_date": "2026-12-23",
-    "signal_close": 44.1,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
-   },
-   {
     "stock_id": "3050",
     "stock_name": "鈺德",
     "type": "twse",
     "signal_date": "2026-12-23",
     "signal_close": 9.97,
-    "today_close": null,
-    "forward_return_pct": null,
-    "note": "查無今日收盤資料（可能停牌或當天非交易日）"
+    "today_close": 10,
+    "forward_return_pct": 0.3
+   },
+   {
+    "stock_id": "3205",
+    "stock_name": "佰研",
+    "type": "tpex",
+    "signal_date": "2026-12-23",
+    "signal_close": 44.1,
+    "today_close": 44,
+    "forward_return_pct": -0.23
    }
   ]
  },
- "generated_at": "2026-12-26 04:49"
+ "generated_at": "2026-12-26 23:56"
 }
